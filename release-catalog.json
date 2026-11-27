@@ -1,0 +1,22 @@
+{
+  "product": "amazon-ops-antigravity",
+  "tier": "basic",
+  "latest_preview": "1.0.0",
+  "stable_release": "1.0.0",
+  "version": "1.0.0",
+  "plugin_version": "1.0.0+antigravity-basic.20261127.1",
+  "updated": "2026-11-27",
+  "release_url": "https://github.com/TKKW-007/amazon-antigravity-agent/releases/tag/v1.0.0",
+  "platforms": {
+    "windows": {
+      "file": "Amazon-Ops-Antigravity-1.0.0-windows.zip",
+      "sha256": "417bd599720840d5dbccbd8a7872304e19562a9a36b4ae428a6e7cf9994269fa",
+      "bytes": 6004059
+    },
+    "macos": {
+      "file": "Amazon-Ops-Antigravity-1.0.0-macos.zip",
+      "sha256": "d4c96814e097490ca43950be87f2bd1943b7b3f2e2cb973457a7e98992a40f06",
+      "bytes": 6170154
+    }
+  }
+}
