@@ -10,13 +10,13 @@
   "platforms": {
     "windows": {
       "file": "Amazon-Ops-Antigravity-1.0.0-windows.zip",
-      "sha256": "417bd599720840d5dbccbd8a7872304e19562a9a36b4ae428a6e7cf9994269fa",
-      "bytes": 6004059
+      "sha256": "1861fec63e80573feddb43b9dd0f7df34f6fd5259259f05f74d4e2d134be8272",
+      "bytes": 6004355
     },
     "macos": {
       "file": "Amazon-Ops-Antigravity-1.0.0-macos.zip",
-      "sha256": "d4c96814e097490ca43950be87f2bd1943b7b3f2e2cb973457a7e98992a40f06",
-      "bytes": 6170154
+      "sha256": "f0e315c3f77df2fc042c48d2829f0fe4068e538540c9abf0d263b0ab961b580c",
+      "bytes": 6170462
     }
   }
 }
