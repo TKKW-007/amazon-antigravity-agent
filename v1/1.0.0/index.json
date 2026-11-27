@@ -1,0 +1,11 @@
+{
+  "bytes": 22,
+  "file": "grants.zip",
+  "generated_at": "2026-11-27T16:24:17.709458+00:00",
+  "key_id": "47b6a4e60ebeba55be0bf11e525657f8",
+  "payload_sha256": "740556cc5c10d40949c35471470fcf367f1a6f774c233b4b302cd21647cef41b",
+  "product": "amazon-ops-antigravity",
+  "schema": 1,
+  "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+  "version": "1.0.0"
+}
